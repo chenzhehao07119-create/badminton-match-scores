@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://badminton-match-scores.lunarhare28.chatgpt.site; base-uri 'none'; form-action 'self'">
+  <meta name="site-base" content="/badminton-match-scores/">
+  <meta name="score-api" content="https://badminton-match-scores.lunarhare28.chatgpt.site/api/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fa">
+  <title>羽毛球赛程与积分</title>
+  <link rel="icon" href="/badminton-match-scores/favicon.ico">
+  <link rel="stylesheet" href="/badminton-match-scores/app.css">
+  <script type="module" src="/badminton-match-scores/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="/badminton-match-scores/" aria-label="羽毛球比赛，选手查询首页"><span class="brand-icon" aria-hidden="true"><i></i></span>羽毛球比赛</a>
+      <nav id="nav" aria-label="网站入口"></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <div class="loading" role="status">正在加载赛程…</div>
+  </main>
+  <footer class="shell site-footer"><span>羽毛球比赛</span><span>赛程时间以现场安排为准</span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
